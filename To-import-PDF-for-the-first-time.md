@@ -1,1 +1,1 @@
-![](https://github.com/supermemo/SuperMemoAssistant/blob/master/To-Import-Pdf-For-Firs-Time.gif)
+![](https://github.com/supermemo/Documentation/raw/master/SuperMemoAssistant.Plugins.PDF/How-to-import-pdf-in-your-collection.gif)
