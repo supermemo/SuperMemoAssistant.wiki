@@ -1,1 +1,1 @@
-![](https://github.com/supermemo/SuperMemoAssistant/blob/master/ImageQualit.gif)
+![](https://github.com/supermemo/Documentation/raw/master/SuperMemoAssistant.Plugins.PDF/Difference-in-image-quality.gif)
