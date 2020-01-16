@@ -1,0 +1,1 @@
+![](https://github.com/supermemo/SuperMemoAssistant/blob/master/To-extract-bookmarks.gif)
