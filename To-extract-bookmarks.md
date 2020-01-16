@@ -1,1 +1,1 @@
-![](https://github.com/supermemo/SuperMemoAssistant/blob/master/To-extract-bookmarks.gif)
+![](https://github.com/supermemo/Documentation/raw/master/SuperMemoAssistant.Plugins.PDF/How-to-extract-bookmarks.gif)
