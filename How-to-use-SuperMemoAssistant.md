@@ -1,4 +1,4 @@
-**GIFs of functionality are on the sidebar of this site**
+_GIFs of functionality are on the sidebar of this site_
 
 **Basic functionality**
 
