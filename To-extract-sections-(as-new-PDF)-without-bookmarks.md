@@ -1,1 +1,1 @@
-![](https://github.com/supermemo/SuperMemoAssistant/blob/master/To-extract-sections-without-bookmarks.gif)
+![](https://github.com/supermemo/Documentation/raw/master/SuperMemoAssistant.Plugins.PDF/How-to-extract-sections-without-bookmarks.gif)
