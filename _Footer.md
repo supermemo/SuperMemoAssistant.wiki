@@ -1,1 +1,1 @@
-test
+test![]([[https://github.com/supermemo/SuperMemoAssistant//master/To extract Image With Text.gif|alt=octocat]])
