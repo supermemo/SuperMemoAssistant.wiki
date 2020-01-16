@@ -1,1 +1,1 @@
-![](https://github.com/supermemo/SuperMemoAssistant/blob/master/Concept%20verification%20-%20Hook%20not%20a%20child%20of%20root.gif)
+![](https://github.com/supermemo/Documentation/raw/master/SuperMemoAssistant.Plugins.PDF/Concept-verification-Hook-not-a-child-of-root.gif)
