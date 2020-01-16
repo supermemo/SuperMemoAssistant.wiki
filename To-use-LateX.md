@@ -1,0 +1,1 @@
+![](https://github.com/supermemo/SuperMemoAssistant/blob/master/To%20use%20LateX.gif)
